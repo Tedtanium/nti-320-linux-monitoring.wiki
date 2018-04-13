@@ -4,6 +4,8 @@ These are in /usr/lib/nagios/plugins on the client.
 
 Don't forget whereis.
 
+Use /usr/sbin/nagios -v /etc/nagios/nagios.cfg to see if there are any problems.
+
 now you may have heard
 
 that the bees are dyin
