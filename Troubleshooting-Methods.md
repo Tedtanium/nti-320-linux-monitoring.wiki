@@ -1,0 +1,34 @@
+All commands live in /usr/lib64/nagios/plugins on the server. 
+
+These are in /usr/lib/nagios/plugins on the client.
+
+Don't forget whereis.
+
+now you may have heard
+
+that the bees are dyin
+
+well the truth about Tiny
+
+is horrifyin
+
+shes killin all the bees
+
+shes killin all the bees
+
+i really dont know why
+
+but shes killin all the bees
+
+she can float through the air
+
+and climb up trees
+
+but Tiny Kong's a murderer
+
+...of bees
+
+d-k
+
+goodbye, bees
+
