@@ -1,10 +1,15 @@
 
 [/etc/nagios/] directory:
   [conf.d] serves as a mysite directory, as it contains service configs. 
+
     Slight differences ensure from version differences - Book is 3, we're using 4.
+
     Anything put within [conf.d] with a .cfg extension will be read into Nagios.
+
     Default configurations are stored within the objects folder. Backups should be given ANY file extension BUT .cfg.
+
     [nrpe.cfg] only affects the NRPE client.
+
     To view response times, [grep -iR check_interval * | more] whilst in the directory. Checks recursively.
     [/etc/nagios/objects/templates.cfg] has the default timers for this. By default, this value is 5 in our configs (difference from textbook?)
         Lines can be copied from the templates.cfg to the custom-named file within the conf.d directory.
