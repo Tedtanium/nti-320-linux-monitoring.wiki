@@ -11,7 +11,7 @@ mkdir -p /root/rpmbuild/{BUILD,RPMS,SOURCES,SPECS,SRPMS}
 
 yum install -y wget
 
-**Pulls down the tarball for the package. Place it in the SOURCES directory.**
+**Pulls down the tarball for the package. Place it in the SOURCES directory. When automating, use wget -P <directory>.**
 
 wget <helloworld-0.1.tar.gz (link to raw)>
 
